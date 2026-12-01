@@ -7,7 +7,8 @@ import {
   RenderingCancelledException,
   type RenderTask,
   TextLayer,
-} from 'pdfjs-dist/legacy/webpack.mjs';
+  // TODO(#11): Restore the webpack entry after the supported Expo 58 upgrade verifies its Metro worker fix.
+} from 'pdfjs-dist/legacy/build/pdf.mjs';
 
 import type { ReaderDriver, ReaderDriverState } from '../../../types/reader.js';
 import { ReaderDocumentError } from '../errors/ReaderDocumentError.js';
