@@ -1,5 +1,11 @@
 # @ankhorage/reader
 
+## 0.1.4
+
+### Patch Changes
+
+- 2cd1aa2: Support Expo 58 with React 19.3.0 and React Native 0.88 while preserving the Expo 57 peer contracts.
+
 ## 0.1.3
 
 ### Patch Changes
