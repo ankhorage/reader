@@ -1,5 +1,11 @@
 # @ankhorage/reader
 
+## 0.1.5
+
+### Patch Changes
+
+- 67a4ba8: Prepare Reader for current SDK 58 patch versions and React 19.3 patch releases.
+
 ## 0.1.4
 
 ### Patch Changes
